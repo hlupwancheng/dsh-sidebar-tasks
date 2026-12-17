@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Quick tasks",
+    "description": "Adds a Tasks entry to the left sidebar. Select it to open a lightweight to-do list: press Enter to add a task, click a task to check it off, filter by All, To do, or Done, and undo a deletion within 8 seconds. Tasks stay in this browser; they are not synced, read from sessions or workspace files, or sent to a model."
+  }
+}

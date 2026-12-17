@@ -1,0 +1,70 @@
+{
+  "name": "dsh-sidebar-tasks",
+  "version": "1.0.0",
+  "description": "A lightweight, browser-local to-do list that lives in the DSH left sidebar.",
+  "type": "module",
+  "license": "MIT",
+  "author": "hlupwancheng",
+  "homepage": "https://github.com/hlupwancheng/dsh-sidebar-tasks#readme",
+  "bugs": {
+    "url": "https://github.com/hlupwancheng/dsh-sidebar-tasks/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hlupwancheng/dsh-sidebar-tasks.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek",
+    "plugin",
+    "todo",
+    "tasks",
+    "sidebar",
+    "productivity"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.3",
+    "node": ">=20"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE",
+    "screenshots.json",
+    "assets/screenshots/*.png"
+  ],
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "prepack": "node scripts/check.mjs --strict"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

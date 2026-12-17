@@ -1,0 +1,19 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dshQtPaper" x1="9" y1="7" x2="26" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE9A6"/>
+      <stop offset="1" stop-color="#F7C257"/>
+    </linearGradient>
+    <linearGradient id="dshQtFold" x1="27" y1="21" x2="19" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F2C15C"/>
+      <stop offset="1" stop-color="#D99A34"/>
+    </linearGradient>
+  </defs>
+  <path d="M11.5 6h13A4 4 0 0 1 28.5 10v10.25L18.1 29.4h-6.6A4 4 0 0 1 7.5 25.4V10a4 4 0 0 1 4-4Z" fill="url(#dshQtPaper)"/>
+  <path d="M28.5 20.25 18.1 29.4V20.25Z" fill="url(#dshQtFold)"/>
+  <rect x="12.2" y="11.3" width="4.7" height="4.7" rx="1.5" fill="#2F735F"/>
+  <path d="m13.35 13.55 1.05 1.1 1.45-1.95" stroke="#FFF4D0" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M19 13.65h4.7" stroke="#62451C" stroke-width="1.9" stroke-linecap="round"/>
+  <rect x="12.7" y="18.85" width="3.7" height="3.7" rx="1.2" fill="#FFF3C9" fill-opacity=".55" stroke="#8B632B" stroke-width="1.25"/>
+  <path d="M19 20.7h4.7" stroke="#62451C" stroke-width="1.9" stroke-linecap="round"/>
+</svg>
