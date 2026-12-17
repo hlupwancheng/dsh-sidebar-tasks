@@ -1,6 +1,6 @@
 # Release and marketplace checklist
 
-This repository is live for **`hlupwancheng`** at [`github.com/hlupwancheng/dsh-sidebar-tasks`](https://github.com/hlupwancheng/dsh-sidebar-tasks). The public repository was created on 2026-12-17 (Asia/Shanghai), the initial `main` commit was pushed, the repository description was set, and the `dsh-plugin` topic was added. The package has **not yet been published to npm**.
+This repository is live for **`hlupwancheng`** at [`github.com/hlupwancheng/dsh-sidebar-tasks`](https://github.com/hlupwancheng/dsh-sidebar-tasks). The public repository was created on 2026-12-17 (Asia/Shanghai), `main` was pushed with its first release commit, the repository description was set, and the `dsh-plugin` topic was added. The package is published on npm as **`dsh-sidebar-tasks`**, latest version **`1.0.1`**.
 
 ## 1. Repository status
 
@@ -14,11 +14,14 @@ The catalog requires the repository to be at least one day old and to carry the 
 
 For later updates from a normal Git client, the existing `origin` is `https://github.com/hlupwancheng/dsh-sidebar-tasks.git`. Never commit any account token, npm one-time password, or other credential. A `.gitignore` is included for local build and archive output.
 
-Do not commit real account tokens, npm one-time passwords, or other credentials. A `.gitignore` is included for local build and archive output.
+## 2. npm release status
 
-## 2. Check the package and publish to npm (next step)
+- npm package: [`dsh-sidebar-tasks`](https://www.npmjs.com/package/dsh-sidebar-tasks)
+- Latest version: `1.0.1` (the initial `1.0.0` publication remains in registry history)
+- Registry: `https://registry.npmjs.org/`, public access, MIT license
+- The published artifact's integrity, file count, metadata, and README are checked after the registry finishes serving the new-package release. The initial `1.0.0` publish on 2026-12-17 first appeared only as `0.0.0-stage` and became downloadable a few minutes later; judge availability by the registry document and tarball, not just the publish command's first output.
 
-The intended unscoped name is **`dsh-sidebar-tasks`**. `https://registry.npmjs.org/dsh-sidebar-tasks` returned 404 when checked during preparation on 2026-12-17, which is a snapshot, not a reservation. Confirm it is still free before publishing. If it is taken, choose another unique name and update `package.json`, `cordis.patch.yml`, and the loader `id` at the top of `client.js` together.
+For future releases, bump the version and run the checks and publish commands:
 
 ```sh
 npm run check
@@ -27,19 +30,19 @@ npm login
 npm publish --access public
 ```
 
-The `prepack` script runs the same checks as `npm run check`. The package has no install scripts or runtime dependencies. After publishing, verify the registry artifact before submitting it to any index:
+The `prepack` script runs the same checks as `npm run check`. The package has no install scripts or runtime dependencies. After publishing, verify the registry artifact:
 
 ```sh
 npm view dsh-sidebar-tasks dist-tags.latest dist.tarball repository.url
-npm view dsh-sidebar-tasks@1.0.0
+npm view dsh-sidebar-tasks@1.0.1
 ```
 
-Confirm `dist-tags.latest` is your version, the tarball downloads, and `repository.url` points at the public GitHub repository. New npm packages can briefly return incomplete metadata or a missing tarball after the first publish; wait until the artifact is actually installable. Some pnpm clients only pick up a newly published version after it is at least 24 hours old, so test with the explicit version when trying immediately.
+Confirm `dist-tags.latest` is your version, the tarball downloads, and `repository.url` points at the public GitHub repository. Some pnpm clients only pick up a newly published version after it is at least 24 hours old, so test with the explicit version when trying immediately.
 
 Optional smoke test in a throwaway DSH profile:
 
 ```sh
-dsh plugin --profile <temporary-profile> add dsh-sidebar-tasks@1.0.0
+dsh plugin --profile <temporary-profile> add dsh-sidebar-tasks@1.0.1
 ```
 
 Open the DSH Desktop **Plugins** page or the market and verify the entry, install, enable, and the sidebar shortcut on the released version. The repository screenshots were captured from DSH Desktop 0.3.0-rc.3; no other DSH version is claimed compatible yet.
@@ -59,7 +62,7 @@ Its filename already matches the slug produced by the repository URL, and its `u
 - the exact GitHub repository URL and `owner/repo` name;
 - the `ui` category;
 - one-line English and Chinese descriptions of the actual behavior;
-- no optional `icon` or `tarball` override. The storefront falls back to the owner avatar when no GitHub-hosted raster icon is declared. npm is the preferred install source once published.
+- no optional `icon` or `tarball` override. The storefront falls back to the owner avatar when no GitHub-hosted raster icon is declared. The package is published on npm, which is the preferred install source.
 
 Screenshots are declared in this repository's `screenshots.json`, as the catalog recommends, so they can be updated without another catalog PR. The three PNGs are real captures of the plugin UI in DSH Desktop 0.3.0-rc.3 using demo data.
 

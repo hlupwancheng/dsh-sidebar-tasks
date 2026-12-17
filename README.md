@@ -35,7 +35,7 @@ Real captures from DSH Desktop 0.3.0-rc.3 using demo data, in English and in bot
 
 Requires DSH `^0.3.0-rc.3`. The declared range is deliberately narrow because that is the release this version was built and tested against.
 
-After the package is published to npm or listed in a plugin market:
+The package is published on npm as **`dsh-sidebar-tasks`** and can be installed from the public registry:
 
 - **DSH Desktop / Plugins page:** open **Plugins**, choose **Add plugin**, enter `dsh-sidebar-tasks`, then install and enable it.
 - **DSH CLI** for a web profile: `dsh plugin --profile web add dsh-sidebar-tasks`. Replace `web` with your actual profile name when needed.
@@ -87,9 +87,9 @@ npm pack --dry-run
 
 The UI styles only use DSH theme variables (`--dsw-alias-*`) plus the host's frame clearance variable; no literal UI colors are embedded. `client.js` does not import any DSH client package directly.
 
-### Before publishing
+### Release status
 
-The public repository is live at [`hlupwancheng/dsh-sidebar-tasks`](https://github.com/hlupwancheng/dsh-sidebar-tasks), with `main` pushed and the `dsh-plugin` topic set. The repository metadata and submission YAML already use that account. The package has **not yet been published to npm**. Once the npm release is published, follow the remaining steps in [RELEASING.md](RELEASING.md); verify the registry name `dsh-sidebar-tasks` is still available immediately before publishing.
+The public repository is live at [`hlupwancheng/dsh-sidebar-tasks`](https://github.com/hlupwancheng/dsh-sidebar-tasks), with `main` pushed and the `dsh-plugin` topic set. The package is published on npm as `dsh-sidebar-tasks@1.0.1`. See [RELEASING.md](RELEASING.md) for release verification and the remaining community-market submission steps.
 
 ## License
 

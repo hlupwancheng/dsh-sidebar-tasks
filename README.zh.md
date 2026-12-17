@@ -35,7 +35,7 @@
 
 要求 DSH `^0.3.0-rc.3`。兼容范围故意收得较窄，因为这是本版本实际开发和测试所用的发行版。
 
-在 npm 发布或进入插件市场后：
+本包已作为 **`dsh-sidebar-tasks`** 发布到 npm，可直接从公共 registry 安装：
 
 - **DSH Desktop / 插件页**：打开 **插件**，选择 **添加插件**，输入 `dsh-sidebar-tasks`，然后安装并启用。
 - **DSH CLI（网页配置）**：`dsh plugin --profile web add dsh-sidebar-tasks`。若使用其他配置名，请把 `web` 换掉。
@@ -87,9 +87,9 @@ npm pack --dry-run
 
 界面样式只引用 DSH 主题变量（`--dsw-alias-*`）及宿主的框架留白变量，不嵌入字面 UI 颜色。`client.js` 不直接导入任何 DSH 客户端 UI 包。
 
-### 发布前
+### 发布状态
 
-公开仓库 [`hlupwancheng/dsh-sidebar-tasks`](https://github.com/hlupwancheng/dsh-sidebar-tasks) 已上线，`main` 已推送并设置了 `dsh-plugin` topic；仓库元数据与投稿 YAML 也已使用该账号。本包**尚未发布到 npm**。npm 发布完成后，请按 [RELEASING.md](RELEASING.md) 完成后续步骤；发布前再次确认公开 registry 包名 `dsh-sidebar-tasks` 仍可用。
+公开仓库 [`hlupwancheng/dsh-sidebar-tasks`](https://github.com/hlupwancheng/dsh-sidebar-tasks) 已上线，`main` 已推送并设置了 `dsh-plugin` topic。npm 包已发布为 `dsh-sidebar-tasks@1.0.1`。发布验证与后续社区市场投稿步骤见 [RELEASING.md](RELEASING.md)。
 
 ## 许可证
 

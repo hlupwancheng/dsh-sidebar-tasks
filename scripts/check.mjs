@@ -154,7 +154,7 @@ for (const name of readdirSync(file('assets/screenshots'))) {
 const repoUrl = pkg.repository?.url ?? ''
 const owner = repoUrl.match(/github\.com\/([^/]+)\/dsh-sidebar-tasks(?:\.git)?$/)?.[1]
 assert.ok(owner, 'package.json repository.url must point to github.com/<owner>/dsh-sidebar-tasks')
-assert.match(repoUrl, /^https:\/\/github\.com\//, 'repository.url must be a public https GitHub URL')
+assert.match(repoUrl, /^(?:git\+)?https:\/\/github\.com\//, 'repository.url must be a public https GitHub URL')
 const yamlRelative = `submission/data/plugins/${owner}__dsh-sidebar-tasks.yml`
 expectFile(yamlRelative)
 const submission = text(yamlRelative)
