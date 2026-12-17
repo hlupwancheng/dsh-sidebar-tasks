@@ -89,7 +89,7 @@ npm pack --dry-run
 
 ### 发布前
 
-仓库元数据与投稿 YAML 已设置为 [`hlupwancheng/dsh-sidebar-tasks`](https://github.com/hlupwancheng/dsh-sidebar-tasks)。本包尚未推送或发布到 npm。创建公开 GitHub 仓库并发布 npm 包后，请按 [RELEASING.md](RELEASING.md) 操作。目标公开 registry 包名是 `dsh-sidebar-tasks`；真正发布前请再次确认名称仍可用。
+公开仓库 [`hlupwancheng/dsh-sidebar-tasks`](https://github.com/hlupwancheng/dsh-sidebar-tasks) 已上线，`main` 已推送并设置了 `dsh-plugin` topic；仓库元数据与投稿 YAML 也已使用该账号。本包**尚未发布到 npm**。npm 发布完成后，请按 [RELEASING.md](RELEASING.md) 完成后续步骤；发布前再次确认公开 registry 包名 `dsh-sidebar-tasks` 仍可用。
 
 ## 许可证
 

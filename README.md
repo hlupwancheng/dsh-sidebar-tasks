@@ -89,7 +89,7 @@ The UI styles only use DSH theme variables (`--dsw-alias-*`) plus the host's fra
 
 ### Before publishing
 
-The repository metadata and submission YAML are already set for [`hlupwancheng/dsh-sidebar-tasks`](https://github.com/hlupwancheng/dsh-sidebar-tasks). The package has not yet been pushed or published to npm. After creating the public GitHub repository and publishing the npm package, follow [RELEASING.md](RELEASING.md). The intended registry name is `dsh-sidebar-tasks`; verify availability again immediately before publishing.
+The public repository is live at [`hlupwancheng/dsh-sidebar-tasks`](https://github.com/hlupwancheng/dsh-sidebar-tasks), with `main` pushed and the `dsh-plugin` topic set. The repository metadata and submission YAML already use that account. The package has **not yet been published to npm**. Once the npm release is published, follow the remaining steps in [RELEASING.md](RELEASING.md); verify the registry name `dsh-sidebar-tasks` is still available immediately before publishing.
 
 ## License
 

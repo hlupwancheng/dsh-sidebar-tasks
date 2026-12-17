@@ -1,27 +1,24 @@
 # Release and marketplace checklist
 
-This repository is prepared for **`hlupwancheng`** at [`github.com/hlupwancheng/dsh-sidebar-tasks`](https://github.com/hlupwancheng/dsh-sidebar-tasks). The package metadata, license holder, and submission YAML already use that account. At the last check on 2026-12-17 (Asia/Shanghai), the GitHub account existed, the public repository had not been created yet, and the package had **not** been pushed to GitHub or published to npm.
+This repository is live for **`hlupwancheng`** at [`github.com/hlupwancheng/dsh-sidebar-tasks`](https://github.com/hlupwancheng/dsh-sidebar-tasks). The public repository was created on 2026-12-17 (Asia/Shanghai), the initial `main` commit was pushed, the repository description was set, and the `dsh-plugin` topic was added. The package has **not yet been published to npm**.
 
-## 1. Make the repository public
+## 1. Repository status
 
-1. Create the public GitHub repository `hlupwancheng/dsh-sidebar-tasks`. The catalog requires the repository to be at least one day old and to carry the `dsh-plugin` topic, so open the catalog PR only after that first day has passed. The age requirement applies to the repository, not just the account.
-2. From this directory, initialize `main` and push the prepared files. For example, with Git installed and authenticated for GitHub:
+- Public repository: <https://github.com/hlupwancheng/dsh-sidebar-tasks>
+- Default branch: `main`
+- Initial release commit: `3db8990ca0a08634b571c887222277433482fab3` (`Initial release: dsh-sidebar-tasks`, 19 files, authored by `hlupwancheng`)
+- Topics: `dsh-plugin`
+- Remote metadata and submission YAML point at `hlupwancheng/dsh-sidebar-tasks`.
 
-   ```sh
-   git init -b main
-   git add .
-   git commit -m "Initial release: dsh-sidebar-tasks"
-   git remote add origin https://github.com/hlupwancheng/dsh-sidebar-tasks.git
-   git push -u origin main
-   ```
+The catalog requires the repository to be at least one day old and to carry the `dsh-plugin` topic, so open the catalog PR only after one full day has passed since repository creation. The age requirement applies to the repository, not just the account.
 
-3. On GitHub, add the `dsh-plugin` topic to the repository (and optionally a short About description). The repository metadata in `package.json` and the submission entry already point to `hlupwancheng/dsh-sidebar-tasks`.
+For later updates from a normal Git client, the existing `origin` is `https://github.com/hlupwancheng/dsh-sidebar-tasks.git`. Never commit any account token, npm one-time password, or other credential. A `.gitignore` is included for local build and archive output.
 
 Do not commit real account tokens, npm one-time passwords, or other credentials. A `.gitignore` is included for local build and archive output.
 
-## 2. Check the package and publish to npm
+## 2. Check the package and publish to npm (next step)
 
-The intended unscoped name is **`dsh-sidebar-tasks`**. `https://registry.npmjs.org/dsh-sidebar-tasks` returned 404 when prepared on 2026-12-17, which is a snapshot, not a reservation. Confirm it is still free before publishing. If it is taken, choose another unique name and update `package.json`, `cordis.patch.yml`, and the loader `id` at the top of `client.js` together.
+The intended unscoped name is **`dsh-sidebar-tasks`**. `https://registry.npmjs.org/dsh-sidebar-tasks` returned 404 when checked during preparation on 2026-12-17, which is a snapshot, not a reservation. Confirm it is still free before publishing. If it is taken, choose another unique name and update `package.json`, `cordis.patch.yml`, and the loader `id` at the top of `client.js` together.
 
 ```sh
 npm run check
